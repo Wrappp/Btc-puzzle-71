@@ -126,7 +126,7 @@ When a private key matching Puzzle #71 is found:
 | GPU | Speed |
 |---|---:|
 | RTX 3080 Ti | **49-53s/chunk; 1.5*10^9 key/s** |
-| RTX 5070 | **50s/chunk; 1.5*10^9** |
+| RTX 5070 | **50s/chunk; 1.5*10^9 key/s** |
 | RTX 3070 | **90s/chunk; 880 Mkey/s** |
 | RTX 3060 Ti | **108s/chunk; 733 Mkey/s** |
 | RTX 5060 | **82s/chunk; 966 Mkey/s** |
