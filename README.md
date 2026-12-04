@@ -293,3 +293,4 @@ Research and experimentation with GPU-accelerated cryptographic searches.
 ## 📧 Contact
 
 Interested? Email me: `wrapppair@gmail.com`
+This project is not for sale and the source is not public.
