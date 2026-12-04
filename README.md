@@ -275,7 +275,7 @@ Chunk size is **79,257,600,000 keys**, so time per chunk and speed are directly 
 
 | Client | Client (second GPU / machine) | Client (RTX 5070) |
 |---|---|---|
-| ![Client](https://raw.githubusercontent.com/Wrappp/Btc-puzzle-71/main/client.png) | ![Client 2](https://raw.githubusercontent.com/Wrappp/Btc-puzzle-71/main/client2.png) | ![Client RTX 5070](https://raw.githubusercontent.com/Wrappp/Btc-puzzle-71/main/client%205070.jpg) |
+| ![Client](https://raw.githubusercontent.com/Wrappp/Btc-puzzle-71/main/client%205060.png) | ![Client 2](https://raw.githubusercontent.com/Wrappp/Btc-puzzle-71/main/client%203070.png) | ![Client RTX 5070](https://raw.githubusercontent.com/Wrappp/Btc-puzzle-71/main/client%205070.jpg) |
 
 **Server**
 
