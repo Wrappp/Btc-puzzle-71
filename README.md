@@ -265,7 +265,7 @@ Chunk size is **79,257,600,000 keys**, so time per chunk and speed are directly 
 | RTX 3060 Ti | 108 s | **733 Mkey/s** |
 | RTX 5060 | 82 s | **966 Mkey/s** |
 | RTX 3060 | 136 s | **582 Mkey/s** |
-| Quadro P2000 | ≈ 2 h | **10.8 Mkey/s** |
+| Quadro P2000 | ≈ 2427 s | **32.6 Mkey/s** |
 
 *All figures measured after the latest optimization.*
 
