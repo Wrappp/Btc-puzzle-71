@@ -259,14 +259,26 @@ Chunk size is **79,257,600,000 keys**, so time per chunk and speed are directly 
 
 | GPU | Time / chunk | Speed |
 |---|---:|---:|
-| RTX 3080 Ti | 49–53 s | **≈ 1.5 × 10⁹ key/s** |
-| RTX 5070 | 50 s | **≈ 1.5 × 10⁹ key/s** |
-| RTX 3070 | 90 s | **880 Mkey/s** |
-| RTX 3060 Ti | 108 s | **733 Mkey/s** |
-| RTX 5060 | 82 s | **966 Mkey/s** |
-| RTX 3060 | 136 s | **582 Mkey/s** |
-| Quadro P2000 | ≈ 2427 s | **32.6 Mkey/s** |
+| RTX 3080 Ti | 49–53 s | ≈ 1.5 × 10⁹ key/s** |
+| RTX 5070 | 50 s | ≈ 1.5 × 10⁹ key/s** |
+| RTX 3070 | 90 s | 880 Mkey/s** |
+| RTX 3060 Ti | 108 s | 733 Mkey/s** |
+| RTX 5060 | 82 s | 966 Mkey/s** |
+| RTX 3060 | 136 s | 582 Mkey/s** |
+| Quadro P1000 | ≈ 2920 s | 27.1 Mkey/s** |
+| Quadro P2000 | ≈ 2427 s | 32.6 Mkey/s** |
 
+Revision V2
+
+| GPU | Time / chunk | Speed |
+|---|---:|---:|
+| RTX 3080 Ti | 44 s | **≈ 1.8 × 10⁹ key/s** |
+| RTX 5070 | 38 s | **≈ 2.08 × 10⁹ key/s** |
+| RTX 3070 | 68 s | **≈ 1.16 × 10⁹ key/s** |
+| RTX 5060 | 62 s | **≈ 1.27 × 10⁹ key/s** |
+| RTX 3060 | 116 s | **~ 683 Mkey/s** |
+| Quadro P1000 | ≈ 1114 s | **71.1 Mkey/s** |
+| Quadro P2000 | ≈ 917 s | **86.4 Mkey/s** |
 *All figures measured after the latest optimization.*
 
 ## 🖼️ Screenshots
